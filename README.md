@@ -1,44 +1,41 @@
 <div align="left">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=false&vCenter=true&width=720&lines=Building+reliable+IoT+systems%2C+one+sensor+at+a+time.;ESP32+firmware.+Real-time+dashboards.+Clean+documentation.;Open+to+freelance+and+collaboration+opportunities.)](https://git.io/typing-svg)
+# David Santiago García Suárez
 
-# Santiago García
+**Mechatronics Engineering student — embedded systems and IoT**
 
-**IoT Developer — ESP32, Raspberry Pi, Python, MQTT**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge)](https://github.com/Santi4216)
-[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Resume](https://img.shields.io/badge/Resume-PDF-grey?style=for-the-badge&logo=readdotcv&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge)](https://github.com/Santi4216?tab=repositories)
 
 </div>
 
 ## Summary
 
-Mechatronics Engineering student with a strong interest in IoT, home automation, and robotics, developing IoT and embedded systems solutions. Experience integrating ESP32 and Raspberry Pi hardware with sensors, MQTT/REST communication, and desktop dashboards. Focused on delivering reliable, well-documented systems.
+Mechatronics Engineering student at Universidad Militar Nueva Granada (Bogotá, Colombia). I build embedded and IoT projects around ESP32 and Raspberry Pi: sensors, motors, pumps and servos, with WiFi, HTTP, WebSocket and Bluetooth communication, plus PyQt5 desktop applications and a web interface. I document my projects and add automated tests to them.
 
-**Languages:** English (Fluent) · Spanish (Native) · German (Basic)
+Looking for remote work and open to freelance projects.
 
-## Technical Stack
+**Contact:** [davidsgarcias0410@gmail.com](mailto:davidsgarcias0410@gmail.com)
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+**Languages:** Spanish (native) · English (B2, working toward C1) · German (basic, A1-A2)
+
+## Technical stack
+
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
 ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Featured Projects
+## Projects
 
-| Project | Description | |
-|---|---|---|
-| [**WeatherStation**](https://github.com/Santi4216/WeatherStation) | Real-time monitoring with Kalman filtering and a PyQt5 dashboard | ⭐ 2 |
-| [**actuadores-mezcladordepintura-iot**](https://github.com/Santi4216/actuadores-mezcladordepintura-iot) | WebSocket-driven mixer control with a full state machine | ⭐ 1 |
-| [**Smart-Access-Control-System**](https://github.com/Santi4216/Smart-Access-Control-System) | Access control system with WhatsApp notifications | ⭐ 1 |
-
----
-
-Open to freelance IoT and embedded systems projects — reachable via Upwork or email.
+| Project | What it is |
+|---|---|
+| [**Paint-Mixer-ESP32**](https://github.com/Santi4216/Paint-Mixer-ESP32) | ESP32 pigment mixer: six pumps and an agitator controlled from a web interface over WebSocket, with a state machine, automated tests and CI |
+| [**Smart-Access-Control-System**](https://github.com/Santi4216/Smart-Access-Control-System) | PyQt5 desktop application and ESP32-S3 controller for the door and windows of a prototype house, with WhatsApp alerts |
+| [**WeatherStation**](https://github.com/Santi4216/WeatherStation) | ESP32 weather station with a Kalman-filtered temperature, an HTTP API and a PyQt5 dashboard with live plots, alarms and export |
+| [**rpi-bluetooth-autonomous-car**](https://github.com/Santi4216/rpi-bluetooth-autonomous-car) | Raspberry Pi Zero 2 W 4WD car with Bluetooth manual driving and autonomous obstacle avoidance |
+| [**Digital-Signal-Processing**](https://github.com/Santi4216/Digital-Signal-Processing) | ESP32 and MPU6050 IMU with Kalman and complementary filters and a real-time 3D visualization in Python (team project) |
