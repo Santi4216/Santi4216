@@ -10,7 +10,7 @@
 
 ## Summary
 
-Mechatronics Engineering student at Universidad Militar Nueva Granada (Bogotá, Colombia). I build embedded and IoT projects around ESP32 and Raspberry Pi: sensors, motors, pumps and servos, with WiFi, HTTP, WebSocket and Bluetooth communication, plus PyQt5 desktop applications and a web interface. I document my projects and add automated tests to them.
+Mechatronics Engineering student at Universidad Militar Nueva Granada (Bogotá, Colombia). I build embedded and IoT projects around ESP32 and Raspberry Pi: sensors, motors, pumps and servos, with WiFi, HTTP, WebSocket and Bluetooth communication, plus PyQt5 and PySide6 desktop applications, a web interface, and the kinematics and trajectory planning of a 6-DOF robot arm. I document my projects and add automated tests to them.
 
 Looking for remote work and open to freelance projects.
 
@@ -27,6 +27,7 @@ Looking for remote work and open to freelance projects.
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -34,6 +35,7 @@ Looking for remote work and open to freelance projects.
 
 | Project | What it is |
 |---|---|
+| [**Robot-Arm-6DOF-ESP32**](https://github.com/Santi4216/Robot-Arm-6DOF-ESP32) | 6-DOF robot arm: kinematics, three trajectory-planning methods, a PySide6 GUI with a 3D model and ESP32 firmware with trapezoidal profiles, with automated tests and CI |
 | [**Paint-Mixer-ESP32**](https://github.com/Santi4216/Paint-Mixer-ESP32) | ESP32 pigment mixer: six pumps and an agitator controlled from a web interface over WebSocket, with a state machine, automated tests and CI |
 | [**Smart-Access-Control-System**](https://github.com/Santi4216/Smart-Access-Control-System) | PyQt5 desktop application and ESP32-S3 controller for the door and windows of a prototype house, with WhatsApp alerts |
 | [**WeatherStation**](https://github.com/Santi4216/WeatherStation) | ESP32 weather station with a Kalman-filtered temperature, an HTTP API and a PyQt5 dashboard with live plots, alarms and export |
