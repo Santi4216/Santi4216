@@ -2,7 +2,7 @@
 
 # David Santiago García Suárez
 
-**Mechatronics Engineering student — embedded systems and IoT**
+**Mechatronics Engineering student — embedded systems, IoT and data pipelines**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge)](https://github.com/Santi4216?tab=repositories)
 
@@ -10,7 +10,8 @@
 
 ## Summary
 
-Mechatronics Engineering student at Universidad Militar Nueva Granada (Bogotá, Colombia). I build embedded and IoT projects around ESP32 and Raspberry Pi: sensors, motors, pumps and servos, with WiFi, HTTP, WebSocket and Bluetooth communication, plus PyQt5 and PySide6 desktop applications, a web interface, and the kinematics and trajectory planning of a 6-DOF robot arm. I document my projects and add automated tests to them.
+Mechatronics Engineering student at Universidad Militar Nueva Granada (Bogotá, Colombia). I build embedded and IoT projects around ESP32 and Raspberry Pi: sensors, motors, pumps and servos, with WiFi, HTTP, WebSocket and Bluetooth communication, plus PyQt5 and PySide6 desktop applications, a web interface, and the kinematics and trajectory planning of a 6-DOF robot arm. I also build data pipelines that take telemetry from the device to the dashboard with MQTT, SQL and Docker.
+I document my projects and add automated tests to them.
 
 Looking for remote work and open to freelance projects.
 
@@ -30,11 +31,17 @@ Looking for remote work and open to freelance projects.
 ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 ## Projects
 
 | Project | What it is |
 |---|---|
+| [**flight-telemetry-iiot**](https://github.com/Santi4216/flight-telemetry-iiot) | Aviation telemetry pipeline: FlightGear and a Python A320 simulator over MQTT into TimescaleDB, with FOQA-style safety alerts, SQL analysis, a Grafana dashboard, automated tests and CI |
 | [**Robot-Arm-6DOF-ESP32**](https://github.com/Santi4216/Robot-Arm-6DOF-ESP32) | 6-DOF robot arm: kinematics, three trajectory-planning methods, a PySide6 GUI with a 3D model and ESP32 firmware with trapezoidal profiles, with automated tests and CI |
 | [**Paint-Mixer-ESP32**](https://github.com/Santi4216/Paint-Mixer-ESP32) | ESP32 pigment mixer: six pumps and an agitator controlled from a web interface over WebSocket, with a state machine, automated tests and CI |
 | [**Smart-Access-Control-System**](https://github.com/Santi4216/Smart-Access-Control-System) | PyQt5 desktop application and ESP32-S3 controller for the door and windows of a prototype house, with WhatsApp alerts |
