@@ -4,7 +4,7 @@
 
 **Mechatronics Engineering student — embedded systems, IoT and data pipelines**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge)](https://github.com/Santi4216?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge)](https://github.com/Santi4216?tab=repositories) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-santiago-garcia-suarez-7171b2264)
 
 </div>
 
